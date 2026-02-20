@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PROJECT</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Option 1: Include in HTML -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css"
+    />
+  </head>
+  <body>
+    <!-- navbeginning -->
+    <nav
+      class="navbar navbar-expand-lg bg-light fixed-top"
+      style="border-bottom: 1px solid black; border-top: 1px solid black"
+    >
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"
+          ><span
+            style="color: white; background-color: black; border-radius: 2px"
+            >E</span
+          ><span><b>EliteStore</b></span></a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarTogglerDemo02"
+          aria-controls="navbarTogglerDemo02"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Categories</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Deals</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">About</a>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+            <button class="btn btn-outline-success" type="submit">
+              Search
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <!-- nav end -->
+    <br />
+    <br />
+    <br />
+    <!-- body section -->
+    <section class="banner-section">
+      <div class="container">
+        <div class="row">
+          <!-- section 1 -->
+          <div class="d-none d-lg-block col-12 col-lg-3 sticky-top">
+            <div class="sticky-top border p-3" style="border-radius: 10px">
+              <h6 class="d-md-block d-sm-block" style="margin-top: 5px">
+                <i class="fa-solid fa-filter"></i> Filter
+              </h6>
+              <!-- first category -->
+              <div class="category-one p-0" style="margin-top: 40px">
+                <label for="category"
+                  ><h6 style="font-size: 13px">Categories</h6></label
+                >
+                <select class="categories-one">
+                  <option value=""></option>
+                  <option value="">
+                    Electronics <span class="span-group">156</span>
+                  </option>
+                  <option value="">
+                    Clothes <span class="span-group">89</span>
+                  </option>
+                  <option value="">
+                    Books <span class="span-group">234</span>
+                  </option>
+                  <option value="">
+                    Home and Garden <span class="span-group">67</span>
+                  </option>
+                  <option value="">
+                    Sports <span class="span-group">45</span>
+                  </option>
+                  <option value="">
+                    Beauty <span class="span-group">78</span>
+                  </option>
+                </select>
+              </div>
+              <!-- first category end -->
+              <!-- second category -->
+              <label for="category"
+                ><h6 style="font-size: 13px" ;>Prize Range</h6></label
+              >
+              <input type="range" />
+              <!-- second category end -->
+              <!-- third category -->
+              <label for="category"
+                ><h6 style="font-size: 13px">Maximum Rating</h6></label
+              >
+              <select
+                class=""
+                style="width: 162px; border: none; font-size: 12px"
+              >
+                <option value=""></option>
+                <option value="">4 + star</option>
+                <option value="">3 + star</option>
+                <option value="">2 + star</option>
+                <option value="">1 + star</option>
+              </select>
+
+              <!-- third category end -->
+            </div>
+          </div>
+          <!-- section 1 end -->
+
+          <!-- section 2 -->
+
+          <div class="col-lg-9 p-2">
+            <div class="row">
+              <div class="col-lg-7 col-md-12 col-sm-12">
+                <p class="d-flex" style="font-size: 14px">
+                  Product (8)
+                  <span class="d-none"
+                    ><i class="fa-solid fa-filter"></i> Filter</span
+                  >
+                </p>
+              </div>
+              <div class="col-lg-5 col-md-12 col-sm-12">
+                <div class="rounded gap-3 d-flex">
+                  <p class="border">
+                    <i class="bi bi-grid-3x3"></i>
+                    <i class="bi bi-blockquote-left"></i>
+                  </p>
+                  <p class="parara border">
+                    <b><i class="bi bi-arrow-down-up"></i></b> sort by:
+                    Relevance. <i class="bi bi-caret-down"></i>
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- card one general -->
+            <div class="row row-cols-1 row-cols-md-3 g-4 p-4">
+              <!-- card one -->
+              <div class="col-lg-3">
+                <div class="card h-10 pb-3 p-0">
+                  <div class="position-relative d-inline-block">
+                    <img src="photo.jpeg" class="card-img-top" alt="..." />
+                    <span
+                      class="position-absolute top-0 start-0 m-2 badge bg-danger"
+                    >
+                      -20%
+                    </span>
+
+                    <span
+                      class="position-absolute top-0 end-0 m-2 badge bg-white"
+                    >
+                      <i style="color: black" class="fa-regular fa-heart"></i>
+                    </span>
+                  </div>
+                  <div class="card-body">
+                    <h5 class="card-title">Premium Wireless Headphones</h5>
+                    <p class="card-text">
+                      <small style="color: #fdc600"
+                        >★★★★☆ <span style="color: black">(128)</span></small
+                      >
+                      <br />
+                      <b>$199</b> <small><del>$249</del> </small>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- card two -->
+              <div class="col-lg-3">
+                <div class="card h-10 pb-3 p-0">
+                  <div class="position-relative d-inline-block">
+                    <img src="photo1.jpeg" class="card-img-top" alt="..." />
+
+                    <span
+                      class="position-absolute top-0 start-0 m-2 badge bg-success"
+                    >
+                      New
+                    </span>
+
+                    <span
+                      class="position-absolute top-0 end-0 m-2 badge bg-white"
+                    >
+                      <i style="color: black" class="fa-regular fa-heart"></i>
+                    </span>
+                  </div>
+                  <div class="card-body">
+                    <h5 class="card-title">Designer Cotton T-Shirt</h5>
+                    <p class="card-text">
+                      <small style="color: #fdc600"
+                        >★★★★☆ <span style="color: black">(85)</span></small
+                      >
+                      <br />
+                      <b>$29</b>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- card three -->
+              <div class="col-lg-3">
+                <div class="card h-10 pb-3 p-0">
+                  <div class="position-relative d-inline-block">
+                    <img src="photo2.jpeg" class="card-img-top" alt="..." />
+
+                    <span
+                      class="position-absolute top-0 end-0 m-2 badge bg-white"
+                    >
+                      <i style="color: black" class="fa-regular fa-heart"></i>
+                    </span>
+                  </div>
+                  <div class="card-body">
+                    <h5 class="card-title">JavaScript: The Definitive Guide</h5>
+                    <p class="card-text">
+                      <small style="color: #fdc600"
+                        >★★★★☆ <span style="color: black">(234)</span></small
+                      >
+                      <br />
+                      <b>$45</b>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- card four -->
+              <div class="col-lg-3">
+                <div class="card h-10 pb-3 p-0">
+                  <div class="position-relative d-inline-block">
+                    <img src="photo3.jpeg" class="card-img-top" alt="..." />
+
+                    <span
+                      class="position-absolute top-0 start-0 m-2 badge bg-danger"
+                    >
+                      -26%
+                    </span>
+
+                    <span
+                      class="position-absolute top-0 end-0 m-2 badge bg-white"
+                    >
+                      <i style="color: black" class="fa-regular fa-heart"></i>
+                    </span>
+                  </div>
+                  <div class="card-body">
+                    <h5 class="card-title">Smart Home Security Camera</h5>
+                    <p class="card-text">
+                      <small style="color: #fdc600"
+                        >★★★★☆ <span style="color: black">(67)</span></small
+                      >
+                      <br />
+                      <b>$89</b> <small><del>$120</del> </small>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- card one general end -->
+
+            <!-- card two general -->
+            <div class="row row-cols-1 row-cols-md-3 g-4 p-4">
+              <!-- card one -->
+              <div class="col-lg-3">
+                <div class="card h-10 pb-3 p-0">
+                  <div class="position-relative d-inline-block">
+                    <img src="photo4.jpeg" class="card-img-top" alt="..." />
+                    <span
+                      class="position-absolute top-0 start-0 m-2 badge bg-success"
+                    >
+                      New
+                    </span>
+
+                    <span
+                      class="position-absolute top-0 end-0 m-2 badge bg-white"
+                    >
+                      <i style="color: black" class="fa-regular fa-heart"></i>
+                    </span>
+                  </div>
+                  <div class="card-body">
+                    <h5 class="card-title">Organic Garden Planter Set</h5>
+                    <p class="card-text">
+                      <small style="color: #fdc600"
+                        >★★★★☆ <span style="color: black">(92)</span></small
+                      >
+                      <br />
+                      <b>$34</b>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- card two -->
+              <div class="col-lg-3">
+                <div class="card h-10 pb-3 p-0">
+                  <div class="position-relative d-inline-block">
+                    <img src="photo5.jpeg" class="card-img-top" alt="..." />
+
+                    <span
+                      class="position-absolute top-0 end-0 m-2 badge bg-white"
+                    >
+                      <i style="color: black" class="fa-regular fa-heart"></i>
+                    </span>
+                  </div>
+                  <div class="card-body">
+                    <h5 class="card-title">Professional Running Shoes</h5>
+                    <p class="card-text">
+                      <small style="color: #fdc600"
+                        >★★★★☆ <span style="color: black">(156)</span></small
+                      >
+                      <br />
+                      <b>$124</b>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- card three -->
+              <div class="col-lg-3">
+                <div class="card h-10 pb-3 p-0">
+                  <div class="position-relative d-inline-block">
+                    <img src="photo6.jpeg" class="card-img-top" alt="..." />
+                    <span
+                      class="position-absolute top-0 start-0 m-2 badge bg-danger"
+                    >
+                      -20%
+                    </span>
+
+                    <span
+                      class="position-absolute top-0 end-0 m-2 badge bg-white"
+                    >
+                      <i style="color: black" class="fa-regular fa-heart"></i>
+                    </span>
+                  </div>
+                  <div class="card-body">
+                    <h5 class="card-title">Professional Running Shoes</h5>
+                    <p class="card-text">
+                      <small style="color: #fdc600"
+                        >★★★★☆ <span style="color: black">(143)</span></small
+                      >
+                      <br />
+                      <b>$75</b> <small><del>$98</del></small>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- card four -->
+              <div class="col-lg-3">
+                <div class="card h-10 pb-3 p-0">
+                  <div class="position-relative d-inline-block">
+                    <img src="photo7.jpeg" class="card-img-top" alt="..." />
+
+                    <span
+                      class="position-absolute top-0 end-0 m-2 badge bg-white"
+                    >
+                      <i style="color: black" class="fa-regular fa-heart"></i>
+                    </span>
+                  </div>
+                  <div class="card-body">
+                    <h5 class="card-title">Vintage Denim Jacket</h5>
+                    <p class="card-text">
+                      <small style="color: #fdc600"
+                        >★★★★☆ <span style="color: black">(4.7)</span></small
+                      >
+                      <br />
+                      <b>$69</b>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- card two general end -->
+          </div>
+
+          <!-- section 2 end -->
+        </div>
+      </div>
+    </section>
+    <!-- body section end -->
+    <br />
+
+    <!-- footer -->
+    <footer class="footer-section p-4">
+      <div class="container-fluid">
+        <div class="row">
+          <!-- blank spot -->
+          <div class="col-lg-1 d-none d-lg-block"></div>
+          <!-- footer one -->
+          <div class="col-lg-3 p-2">
+            <p>
+              <span
+                style="
+                  color: white;
+                  background-color: black;
+                  border-radius: 2px;
+                "
+                >E</span
+              >
+              <b>EliteStore</b>
+            </p>
+            <small style="color: #717182; font-size: 12px"
+              >Your one-stop destination for quality products at unbeatable
+              prices. Shop with confidence and enjoy fast, reliable delivery.
+            </small>
+            <p style="padding: 15px">
+              <a style="color: black" href="#"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a style="color: black" href="#"
+                ><i class="fa-brands fa-twitter"></i
+              ></a>
+              <a style="color: black" href="#"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a style="color: black" href="#"
+                ><i class="fa-brands fa-youtube"></i
+              ></a>
+            </p>
+          </div>
+          <!-- footer two -->
+          <div class="col-lg-2 p-2">
+            <h6>Quick links</h6>
+
+            <div class="p-0" style="color: #717182; font-size: 15px">
+              <a class="list-style" href="">About Us</a> <br />
+              <a class="list-style" href="">Contact </a> <br />
+              <a class="list-style" href="">FAQ</a> <br />
+              <a class="list-style" href="">Shipping Info</a> <br />
+              <a class="list-style" href="">Return</a> <br />
+            </div>
+          </div>
+          <!-- footer three -->
+          <div class="col-lg-2 p-2">
+            <h6>Categories</h6>
+            <div style="color: #717182; font-size: 15px">
+              <a class="list-style" href=""> Electrons</a><br />
+              <a class="list-style" href="">Clothing</a> <br />
+              <a class="list-style" href="">Books</a> <br />
+              <a class="list-style" href="">Home & Garden</a> <br />
+              <a class="list-style" href="">Sports</a> <br />
+            </div>
+          </div>
+          <!-- footer four -->
+          <div class="col-lg-3 p-2">
+            <h6>Stay Updated</h6>
+            <p style="color: #717182; font-size: 12px">
+              Subscribe to our newsletter for the latest deals and updates.
+            </p>
+            <input type="email" placeholder="Enter your email" />
+            <span><i class="fa-solid fa-envelope"></i></span> <br />
+            <p style="color: #717182; font-size: 12px">
+              By subscribing, you agree to our Privacy Policy and Terms.
+            </p>
+          </div>
+          <!-- blank spot -->
+          <div class="col-lg-1 d-none d-lg-block"></div>
+        </div>
+      </div>
+    </footer>
+    <!-- footer end -->
+
+    <section class="container d-none d-lg-block">
+      <div
+        class="d-flex justify-content-between text-muted"
+        style="font-size: 10px"
+      >
+        <div>
+          <p>2025 Elitestore.All rights reserved.</p>
+        </div>
+        <div class="d-flex gap-3">
+          <p>Privacy Policy</p>
+          <p>Terms of service</p>
+          <p>Cookie Policy</p>
+        </div>
+      </div>
+    </section>
+    <script src="script.JS"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
